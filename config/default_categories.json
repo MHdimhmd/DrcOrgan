@@ -1,0 +1,182 @@
+[
+ {
+  "id": "media",
+  "parent": "",
+  "name": "Media",
+  "icon": "image"
+ },
+ {
+  "id": "media/photos",
+  "parent": "media",
+  "name": "Photos",
+  "icon": "image"
+ },
+ {
+  "id": "media/videos",
+  "parent": "media",
+  "name": "Videos",
+  "icon": "video"
+ },
+ {
+  "id": "media/music",
+  "parent": "media",
+  "name": "Music",
+  "icon": "music"
+ },
+ {
+  "id": "documents",
+  "parent": "",
+  "name": "Documents",
+  "icon": "file-text"
+ },
+ {
+  "id": "documents/pdf",
+  "parent": "documents",
+  "name": "PDF",
+  "icon": "file-text"
+ },
+ {
+  "id": "documents/text",
+  "parent": "documents",
+  "name": "Text",
+  "icon": "file-text"
+ },
+ {
+  "id": "documents/other-documents",
+  "parent": "documents",
+  "name": "Other Documents",
+  "icon": "file-text"
+ },
+ {
+  "id": "office",
+  "parent": "",
+  "name": "Office",
+  "icon": "briefcase-business"
+ },
+ {
+  "id": "office/word",
+  "parent": "office",
+  "name": "Word",
+  "icon": "file-text"
+ },
+ {
+  "id": "office/excel",
+  "parent": "office",
+  "name": "Excel",
+  "icon": "file-text"
+ },
+ {
+  "id": "office/powerpoint",
+  "parent": "office",
+  "name": "PowerPoint",
+  "icon": "monitor"
+ },
+ {
+  "id": "programming",
+  "parent": "",
+  "name": "Programming",
+  "icon": "code-2"
+ },
+ {
+  "id": "programming/source-code",
+  "parent": "programming",
+  "name": "Source Code",
+  "icon": "code-2"
+ },
+ {
+  "id": "programming/development-tools",
+  "parent": "programming",
+  "name": "Development Tools",
+  "icon": "wrench"
+ },
+ {
+  "id": "programming/projects",
+  "parent": "programming",
+  "name": "Projects",
+  "icon": "folder"
+ },
+ {
+  "id": "university",
+  "parent": "",
+  "name": "University",
+  "icon": "graduation-cap"
+ },
+ {
+  "id": "university/notes",
+  "parent": "university",
+  "name": "Notes",
+  "icon": "file-text"
+ },
+ {
+  "id": "university/books",
+  "parent": "university",
+  "name": "Books",
+  "icon": "graduation-cap"
+ },
+ {
+  "id": "university/assignments",
+  "parent": "university",
+  "name": "Assignments",
+  "icon": "graduation-cap"
+ },
+ {
+  "id": "university/research",
+  "parent": "university",
+  "name": "Research",
+  "icon": "graduation-cap"
+ },
+ {
+  "id": "applications",
+  "parent": "",
+  "name": "Applications",
+  "icon": "app-window"
+ },
+ {
+  "id": "applications/installers",
+  "parent": "applications",
+  "name": "Installers",
+  "icon": "download"
+ },
+ {
+  "id": "applications/shortcuts",
+  "parent": "applications",
+  "name": "Shortcuts",
+  "icon": "app-window"
+ },
+ {
+  "id": "archives",
+  "parent": "",
+  "name": "Archives",
+  "icon": "archive"
+ },
+ {
+  "id": "archives/zip",
+  "parent": "archives",
+  "name": "ZIP",
+  "icon": "archive"
+ },
+ {
+  "id": "archives/rar",
+  "parent": "archives",
+  "name": "RAR",
+  "icon": "archive"
+ },
+ {
+  "id": "archives/7z",
+  "parent": "archives",
+  "name": "7Z",
+  "icon": "archive"
+ },
+ {
+  "id": "other",
+  "parent": "",
+  "name": "Other",
+  "icon": "folder"
+ },
+ {
+  "id": "other/unknown-files",
+  "parent": "other",
+  "name": "Unknown Files",
+  "icon": "folder"
+ }
+]

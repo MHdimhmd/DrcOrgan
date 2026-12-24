@@ -1,0 +1,17 @@
+name: Windows build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - uses: jurplel/install-qt-action@v4
+        with: { version: '6.7.*', arch: win64_msvc2019_64 }
+      - name: Build, test and package
+        shell: cmd
+        run: |
+          set QT_DIR=%QT_ROOT_DIR%
+          set VCPKG_ROOT=%VCPKG_INSTALLATION_ROOT%
+          call scripts\package_windows.bat
+      - uses: actions/upload-artifact@v4
+        with: { name: DexOrgan-win64, path: dist/DexOrgan }

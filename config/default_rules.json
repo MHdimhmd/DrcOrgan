@@ -1,0 +1,112 @@
+[
+ {
+  "tier": 1,
+  "category": "university/assignments",
+  "keywords": "assignment,homework,تمرین,تکلیف",
+  "extensions": ".pdf .doc .docx .odt .txt .md .rtf .ppt .pptx"
+ },
+ {
+  "tier": 1,
+  "category": "university/notes",
+  "keywords": "lecture,notes,جزوه",
+  "extensions": ".pdf .doc .docx .odt .txt .md .rtf .ppt .pptx"
+ },
+ {
+  "tier": 1,
+  "category": "university/research",
+  "keywords": "thesis,research,پایان‌نامه,مقاله",
+  "extensions": ".pdf .doc .docx .odt .txt .md .rtf .ppt .pptx"
+ },
+ {
+  "tier": 1,
+  "category": "university/books",
+  "keywords": "textbook,کتاب",
+  "extensions": ".pdf .epub .djvu"
+ },
+ {
+  "tier": 1,
+  "category": "applications/installers",
+  "keywords": "setup,install,installer",
+  "extensions": ".exe .msi"
+ },
+ {
+  "tier": 2,
+  "category": "media/photos",
+  "extensions": ".jpg .jpeg .png .gif .bmp .webp .heic .tif .tiff .svg .raw"
+ },
+ {
+  "tier": 2,
+  "category": "media/videos",
+  "extensions": ".mp4 .mkv .avi .mov .wmv .webm .flv"
+ },
+ {
+  "tier": 2,
+  "category": "media/music",
+  "extensions": ".mp3 .wav .flac .aac .ogg .m4a .wma"
+ },
+ {
+  "tier": 2,
+  "category": "documents/pdf",
+  "extensions": ".pdf"
+ },
+ {
+  "tier": 2,
+  "category": "documents/text",
+  "extensions": ".txt .md .log"
+ },
+ {
+  "tier": 2,
+  "category": "documents/other-documents",
+  "extensions": ".rtf .odt .ods .odp .epub .djvu .xps"
+ },
+ {
+  "tier": 2,
+  "category": "office/word",
+  "extensions": ".doc .docx .dotx"
+ },
+ {
+  "tier": 2,
+  "category": "office/excel",
+  "extensions": ".xls .xlsx .xlsm .csv"
+ },
+ {
+  "tier": 2,
+  "category": "office/powerpoint",
+  "extensions": ".ppt .pptx .ppsx"
+ },
+ {
+  "tier": 2,
+  "category": "programming/source-code",
+  "extensions": ".py .js .ts .jsx .tsx .c .cpp .h .cs .java .go .rs .php .rb .html .css .sql .sh .ipynb .json .xml .yaml .yml"
+ },
+ {
+  "tier": 2,
+  "category": "programming/projects",
+  "extensions": ".sln .csproj .vcxproj .code-workspace"
+ },
+ {
+  "tier": 2,
+  "category": "applications/installers",
+  "extensions": ".msi .msix .appx"
+ },
+ {
+  "tier": 2,
+  "category": "applications/shortcuts",
+  "extensions": ".lnk .url"
+ },
+ {
+  "tier": 2,
+  "category": "archives/zip",
+  "extensions": ".zip .tar .gz"
+ },
+ {
+  "tier": 2,
+  "category": "archives/rar",
+  "extensions": ".rar"
+ },
+ {
+  "tier": 2,
+  "category": "archives/7z",
+  "extensions": ".7z"
+ }
+]
